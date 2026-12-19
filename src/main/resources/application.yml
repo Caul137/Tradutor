@@ -1,0 +1,4 @@
+translator:
+  api:
+    url: https://libretranslate.com/translate
+    api-key: ${LIBRETRANSLATE_API_KEY:}
